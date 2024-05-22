@@ -6,11 +6,11 @@ Cloud gaming is becoming increasingly popular and it's an affordable option if y
 
 Contents
 In this topic you will learn how to get started with Steam. Here are the features this guide is going to cover:
-1. [What is Steam Link?](#What-is-Steam-Link)
-2. [How Does Steam Remote Play Work?](#How-Does-Steam-Remote-Play-Work?)
-3. [Can Steam Remote Play Over the Internet?](#Can-Steam-Remote-Play-Over-the-Internet?)
-4. [How to Set Up the Host Computer for Remote Play?](#How-to-Set-Up-the-Host-Computer-for-Remote-Play?)
-5. [How to Set Up a Guest Device for Steam Remote Play?](#How-to-Set-Up-a-Guest-Device-for-Steam-Remote-Play?)
+1. [What is Steam Link?](##What-is-Steam-Link)
+2. [How Does Steam Remote Play Work?](##How-Does-Steam-Remote-Play-Work?)
+3. [Can Steam Remote Play Over the Internet?](##Can-Steam-Remote-Play-Over-the-Internet?)
+4. [How to Set Up the Host Computer for Remote Play?](##How-to-Set-Up-the-Host-Computer-for-Remote-Play?)
+5. [How to Set Up a Guest Device for Steam Remote Play?](##How-to-Set-Up-a-Guest-Device-for-Steam-Remote-Play?)
 
 
 ## What is Steam Link?
