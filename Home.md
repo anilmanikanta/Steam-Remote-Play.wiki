@@ -91,6 +91,6 @@ You can also select control quality-related options for clients. These can also 
 
 11. Below images show how the games look on Android and on Windows laptops, streamed from a 4K monitor.
 
-![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022345.jpg)
-![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022429.jpg)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/014faa41510436ddb89be0409d76e3fce8df2fe0/Screenshot%202024-05-23%20024616.jpg)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/014faa41510436ddb89be0409d76e3fce8df2fe0/Screenshot%202024-05-23%20024651.jpg)
 
