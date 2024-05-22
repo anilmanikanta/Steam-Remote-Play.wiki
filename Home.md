@@ -1,6 +1,6 @@
 # Steam Remote Play - Set Up Your Personal Cloud Gaming PC
 Follow this guide to set up Steam Remote Play for all your devices. Your devices don't even have to be in the same vicinity, but latency can be kept to a minimum if your devices are close by when using Steam cloud gaming.
-
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/main/Screenshot%202024-05-23%20002136.png?raw=true)
 Cloud gaming is becoming increasingly popular and it's an affordable option if you don't want to spend thousands of dollars on gaming hardware, now that graphic cards are selling more than twice the MSRP price.
 
 
@@ -37,7 +37,13 @@ Remote Play worked flawlessly on 4G+ connection.
 
 ## How to Set Up the Host Computer for Remote Play?
 1. Launch the Stream client on your Host computer and enable Remote Play.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021601.jpg)
+
 2. Open **Steam** and access the Steam menu, then _Settings_.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021658.jpg)
+
 3. Navigate to **Remote Play** and toggle the _Enable Remote Play_ options.
 
 In the same window, you can select a few options including pairing with a Steam Link hardware box, unpairing all previously paired devices, setting a security pin that must be entered on the guest at the start of each session.
@@ -47,14 +53,46 @@ You can also select control quality-related options for clients. These can also 
 
 1. Download the appropriate Steam Link app and install it.
 2. Launch the **Steam Link App**.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021735.jpg)
+
 3. Pair a controller, select touch controls, or press Skip to use included keyboard and mouse.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021758.jpg)
+
 4. The app will then automatically scan for new computers running Steam.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021818.jpg)
+
 5. Enter a Pin on the Host computer to confirm the connection request.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021850.jpg)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021911.jpg)
+
 6. Perform speed test once connection is established.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021929.jpg)
+
 7. Select the host computer you want to connect to and press **Start Playing**.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021954.jpg)
+
 8. Steam will start on both the host and guest, **mirroring the screen contents**. 
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022019.jpg)
+
 9. Your guest device might show some overlays, if you're using touch controls instead of hardware controls.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022054.jpg)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022117.jpg)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022157.jpg)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022302.jpg)
+
 10. Press and three-dot menu (Android) or hold ESC (Windows) to access settings and adjust on the fly. You can change Controller settings and streaming quality.
+
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022345.jpg)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022429.jpg)
+
 11. Below image sshows how the games look on Android and on Windows laptops, streamed from a 4K monitor.
 
 
