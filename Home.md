@@ -75,24 +75,22 @@ You can also select control quality-related options for clients. These can also 
 
 7. Select the host computer you want to connect to and press **Start Playing**.
 
-![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20021954.jpg)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/a7f268a689c6ac960c5616b49e7754297edf1835/Screenshot%202024-05-23%20021954.jpg)
 
 8. Steam will start on both the host and guest, **mirroring the screen contents**. 
-
-![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022019.jpg)
-
 9. Your guest device might show some overlays, if you're using touch controls instead of hardware controls.
 
-![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022054.jpg)
-![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022117.jpg)
-![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022157.jpg)
-![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022302.jpg)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/a7f268a689c6ac960c5616b49e7754297edf1835/Screenshot%202024-05-23%20022019.jpg)
 
 10. Press and three-dot menu (Android) or hold ESC (Windows) to access settings and adjust on the fly. You can change Controller settings and streaming quality.
 
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/a7f268a689c6ac960c5616b49e7754297edf1835/Screenshot%202024-05-23%20023654.png)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/a7f268a689c6ac960c5616b49e7754297edf1835/Screenshot%202024-05-23%20023727.png)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/a7f268a689c6ac960c5616b49e7754297edf1835/Screenshot%202024-05-23%20023744.png)
+![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/a7f268a689c6ac960c5616b49e7754297edf1835/Screenshot%202024-05-23%20022302.jpg)
+
+11. Below images show how the games look on Android and on Windows laptops, streamed from a 4K monitor.
+
 ![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022345.jpg)
 ![](https://github.com/anilmanikanta/Steam-Remote-Play/blob/274a746c1c5b24cc810afa94381b33c69f22d780/Screenshot%202024-05-23%20022429.jpg)
-
-11. Below image sshows how the games look on Android and on Windows laptops, streamed from a 4K monitor.
-
 
